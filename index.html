@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kekik — Mutfak & Kahve · Alsancak, İzmir</title>
+  <meta name="description" content="Kekik: Alsancak'ta serpme kahvaltı, odun ateşinde pizza, ev yapımı makarna ve nitelikli kahve. Menü, fiyatlar ve yol tarifi." />
+  <meta name="theme-color" content="#2A1A12" />
+  <meta property="og:title" content="Kekik — Mutfak & Kahve" />
+  <meta property="og:description" content="Alsancak'ta sıcak bir masa. Menüye göz atın, yol tarifi alın." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&h=630&q=80" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23C2562B'/%3E%3Cpath d='M32 14c-9 8-12 16-12 22a12 12 0 0 0 24 0c0-6-3-14-12-22Zm0 8v28' stroke='%23FFF4E6' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="Kekik ana sayfa">
+        <svg class="logo__leaf" viewBox="0 0 24 24"><use href="#i-leaf"/></svg>
+        <span>Kekik</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Ana menü">
+        <a href="#menu">Menü</a>
+        <a href="#mekan">Mekân</a>
+        <a href="#hikaye">Hikâyemiz</a>
+        <a href="#konum">Konum & Saatler</a>
+        <a class="btn btn--primary nav__cta js-dir" href="#konum"><svg class="ico" viewBox="0 0 24 24"><use href="#i-nav"/></svg> Yol Tarifi Al</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Menüyü aç" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__bg">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=2000&q=80" alt="Ahşap masada özenle hazırlanmış tabaklar" fetchpriority="high" />
+      </div>
+      <div class="container hero__inner">
+        <p class="chip reveal" id="heroStatus"><i></i><span>Bugün açık</span></p>
+        <h1 class="hero__title reveal">Sıcak bir masa,<br /><em>uzun sohbetler.</em></h1>
+        <p class="hero__lead reveal">Alsancak'ın arka sokaklarında; sabah serpme kahvaltı, öğlen odun ateşinde pizza, akşam bir kadeh şarap ve ev yapımı makarna.</p>
+        <div class="hero__actions reveal">
+          <a class="btn btn--primary btn--xl js-dir" href="#konum"><svg class="ico" viewBox="0 0 24 24"><use href="#i-nav"/></svg> Yol Tarifi Al</a>
+          <a class="btn btn--light btn--xl" href="#menu">Menüyü Gör <span class="arr">→</span></a>
+        </div>
+        <p class="hero__addr reveal"><svg viewBox="0 0 24 24"><use href="#i-pin"/></svg><span>Kıbrıs Şehitleri Cd. 1452 Sk. No: 8, Alsancak · <b>Kordon'a 2 dk yürüme</b></span></p>
+      </div>
+      <a href="#imza" class="hero__scroll" aria-label="Aşağı kaydır"><span></span></a>
+    </section>
+
+    <!-- İMZA TABAKLAR -->
+    <section class="section signature" id="imza">
+      <div class="container">
+        <div class="head head--row">
+          <div>
+            <p class="eyebrow reveal">Şefin seçtikleri</p>
+            <h2 class="h2 reveal">Masamızın <em>yıldızları</em></h2>
+          </div>
+          <p class="head__side reveal">Mevsimine göre değişen menümüzde her gün sabah pazardan gelen ürünler, ev yapımı ekşi maya ekmek ve Ege'nin zeytinyağı var.</p>
+        </div>
+        <div class="sig-grid">
+          <article class="sig sig--big reveal">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=1100&h=1300&q=80" alt="Ekşi maya ekmek üzerinde yumurta ve domates" />
+            <div class="sig__body"><span class="sig__tag">Kahvaltı</span><h3>Kekik Serpme Kahvaltı</h3><p>2 kişilik · 18 çeşit, sınırsız çay</p><b>₺1.150</b></div>
+          </article>
+          <article class="sig reveal">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&h=640&q=80" alt="Odun fırınında pişmiş pizza" />
+            <div class="sig__body"><span class="sig__tag">Odun Fırını</span><h3>Margherita di Bufala</h3><b>₺420</b></div>
+          </article>
+          <article class="sig reveal">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=800&h=640&q=80" alt="Patates eşliğinde dana bonfile" />
+            <div class="sig__body"><span class="sig__tag">Izgara</span><h3>Kekikli Dana Bonfile</h3><b>₺780</b></div>
+          </article>
+          <article class="sig reveal">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=800&h=640&q=80" alt="Domates soslu penne" />
+            <div class="sig__body"><span class="sig__tag">Ev Yapımı</span><h3>Penne all'Arrabbiata</h3><b>₺340</b></div>
+          </article>
+          <article class="sig reveal">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&h=640&q=80" alt="Karamel soslu tatlı" />
+            <div class="sig__body"><span class="sig__tag">Tatlı</span><h3>Tuzlu Karamel Brownie</h3><b>₺210</b></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENÜ -->
+    <section class="section menu" id="menu">
+      <div class="container">
+        <div class="head head--center">
+          <p class="eyebrow reveal">Menü & Fiyatlar</p>
+          <h2 class="h2 reveal">Ne <em>yesek?</em></h2>
+          <p class="head__sub reveal">Fiyatlarımıza KDV dahildir. Alerjen bilgisi için lütfen ekibimize danışın.</p>
+        </div>
+
+        <div class="menu-tabs reveal" role="tablist" aria-label="Menü kategorileri">
+          <button class="mtab is-active" role="tab" aria-selected="true" data-tab="kahvalti">☕ Kahvaltı</button>
+          <button class="mtab" role="tab" aria-selected="false" data-tab="baslangic">🥗 Başlangıç & Salata</button>
+          <button class="mtab" role="tab" aria-selected="false" data-tab="ana">🔥 Ana Yemek</button>
+          <button class="mtab" role="tab" aria-selected="false" data-tab="pizza">🍕 Pizza & Makarna</button>
+          <button class="mtab" role="tab" aria-selected="false" data-tab="tatli">🍰 Tatlı</button>
+          <button class="mtab" role="tab" aria-selected="false" data-tab="icecek">🍷 İçecek</button>
+        </div>
+
+        <div class="menu-body">
+          <figure class="menu-photo reveal">
+            <img id="menuPhoto" src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=900&h=1100&q=80" alt="Menü kategorisi görseli" loading="lazy" />
+            <figcaption id="menuCap"><small>Her gün</small>08:00 – 14:00</figcaption>
+          </figure>
+
+          <div class="menu-lists">
+            <ul class="mlist is-active" data-panel="kahvalti">
+              <li><div><h4>Kekik Serpme Kahvaltı <span class="badge badge--hot">En çok tercih edilen</span></h4><p>2 kişilik; peynir tabağı, zeytinler, bal-kaymak, sıcaklar, sınırsız çay</p></div><b>₺1.150</b></li>
+              <li><div><h4>Avokadolu Ekşi Maya Tost <span class="badge badge--veg">Vegan</span></h4><p>Ezilmiş avokado, cherry domates, nar ekşisi, susam</p></div><b>₺290</b></li>
+              <li><div><h4>Kaşarlı Menemen</h4><p>Köy yumurtası, tarla domatesi, sivri biber; köy ekmeği ile</p></div><b>₺240</b></li>
+              <li><div><h4>Çılbır</h4><p>Sarımsaklı süzme yoğurt, poşe yumurta, pul biberli tereyağı</p></div><b>₺260</b></li>
+              <li><div><h4>Pancake Kulesi</h4><p>Akçaağaç şurubu, mevsim meyveleri, mascarpone</p></div><b>₺280</b></li>
+              <li><div><h4>Fransız Tostu</h4><p>Brioche, muz, yaban mersini, tarçınlı krema</p></div><b>₺270</b></li>
+            </ul>
+            <ul class="mlist" data-panel="baslangic">
+              <li><div><h4>Ege Otları Salatası <span class="badge badge--veg">Vegan</span></h4><p>Roka, semizotu, deniz börülcesi, nar, zeytinyağı-limon</p></div><b>₺260</b></li>
+              <li><div><h4>Buddha Bowl <span class="badge badge--veg">Vegan</span></h4><p>Kinoa, nohut, avokado, közlenmiş sebzeler, tahin sos</p></div><b>₺320</b></li>
+              <li><div><h4>Yumurtalı Bahçe Salatası</h4><p>Taze yeşillik, rafadan yumurta, kuşkonmaz, hardal sos</p></div><b>₺280</b></li>
+              <li><div><h4>Közde Patlıcan Ezmesi</h4><p>Sarımsaklı yoğurt, ceviz, odun fırını lavaş</p></div><b>₺190</b></li>
+              <li><div><h4>Kalamar Tava</h4><p>Çıtır kalamar, tarator sos, limon</p></div><b>₺360</b></li>
+            </ul>
+            <ul class="mlist" data-panel="ana">
+              <li><div><h4>Kekikli Dana Bonfile <span class="badge badge--hot">Şefin önerisi</span></h4><p>200 g bonfile, kekikli tereyağı, el kesimi patates</p></div><b>₺780</b></li>
+              <li><div><h4>Ağır Ateşte Kaburga</h4><p>8 saat pişmiş dana kaburga, füme barbekü sos, coleslaw</p></div><b>₺690</b></li>
+              <li><div><h4>Kekik Burger</h4><p>180 g dana köfte, cheddar, karamelize soğan, brioche</p></div><b>₺380</b></li>
+              <li><div><h4>Izgara Levrek</h4><p>Günün balığı, roka, zeytinyağlı sebzeler</p></div><b>₺560</b></li>
+              <li><div><h4>Tavuk Şiş</h4><p>Yoğurtlu marine, bulgur pilavı, közlenmiş biber</p></div><b>₺390</b></li>
+            </ul>
+            <ul class="mlist" data-panel="pizza">
+              <li><div><h4>Margherita di Bufala</h4><p>San Marzano domates, manda mozzarellası, fesleğen</p></div><b>₺420</b></li>
+              <li><div><h4>Diavola <span class="badge badge--spicy">Acılı</span></h4><p>Acı sucuk, mozzarella, bal, pul biber</p></div><b>₺460</b></li>
+              <li><div><h4>Ege Pizza <span class="badge badge--veg">Vejetaryen</span></h4><p>Lor, siyah zeytin, kekik, cherry domates, roka</p></div><b>₺430</b></li>
+              <li><div><h4>Penne all'Arrabbiata <span class="badge badge--spicy">Acılı</span></h4><p>Ev yapımı penne, acılı domates sos, parmesan</p></div><b>₺340</b></li>
+              <li><div><h4>Kremalı Mantarlı Tagliatelle</h4><p>Taze tagliatelle, porçini, trüf yağı</p></div><b>₺390</b></li>
+            </ul>
+            <ul class="mlist" data-panel="tatli">
+              <li><div><h4>Tuzlu Karamel Brownie</h4><p>Sıcak servis, vanilyalı dondurma ile</p></div><b>₺210</b></li>
+              <li><div><h4>San Sebastian Cheesecake</h4><p>Yanık cheesecake, frambuaz sos</p></div><b>₺240</b></li>
+              <li><div><h4>Çilekli Panna Cotta</h4><p>Vanilya, taze çilek, nane</p></div><b>₺190</b></li>
+              <li><div><h4>Fırın Sütlaç</h4><p>Anneanne tarifi, tarçın</p></div><b>₺150</b></li>
+            </ul>
+            <ul class="mlist" data-panel="icecek">
+              <li><div><h4>Filtre Kahve / V60</h4><p>Günün çekirdeği; Etiyopya, Kolombiya</p></div><b>₺110</b></li>
+              <li><div><h4>Flat White / Latte</h4><p>Yulaf veya badem sütü +₺20</p></div><b>₺120</b></li>
+              <li><div><h4>Türk Kahvesi</h4><p>Lokum eşliğinde</p></div><b>₺90</b></li>
+              <li><div><h4>Ev Yapımı Limonata</h4><p>Taze nane, zencefil</p></div><b>₺110</b></li>
+              <li><div><h4>Kadeh Şarap</h4><p>Urla bağlarından, kırmızı / beyaz / roze</p></div><b>₺260</b></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HİKÂYE -->
+    <section class="section story" id="hikaye">
+      <div class="container story__grid">
+        <div class="story__media reveal">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=900&h=1100&q=80" alt="Şef mutfakta sebze doğruyor" />
+          <div class="story__stamp"><b>2016</b><span>'dan beri<br />Alsancak'ta</span></div>
+        </div>
+        <div>
+          <p class="eyebrow reveal">Hikâyemiz</p>
+          <h2 class="h2 reveal">Annemizin mutfağı,<br /><em>Ege'nin bereketi.</em></h2>
+          <p class="reveal">Kekik, iki kardeşin büyükannelerinden kalan tarif defteriyle 2016'da açıldı. Bugün hâlâ aynı şeye inanıyoruz: iyi yemek sabır ister. Ekmeğimizi her sabah kendimiz yapıyor, sebzeyi Urla ve Seferihisar'daki küçük üreticilerden alıyor, pizzamızı meşe odunuyla yanan fırında pişiriyoruz.</p>
+          <ul class="stats">
+            <li class="reveal"><b>48 saat</b><span>mayalanan pizza hamuru</span></li>
+            <li class="reveal"><b>%100</b><span>yerel üretici sebzesi</span></li>
+            <li class="reveal"><b>4.8 ★</b><span>2.300+ Google yorumu</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEKÂN -->
+    <section class="section venue" id="mekan">
+      <div class="container">
+        <div class="head head--row">
+          <div>
+            <p class="eyebrow eyebrow--light reveal">Mekân</p>
+            <h2 class="h2 reveal">İçeride, bahçede<br /><em>ya da barda.</em></h2>
+          </div>
+          <p class="head__side reveal">120 kişilik iç salon, sarmaşıklı arka bahçe ve kahve barı. Doğum günü ve özel davetler için alanı kapatabiliyoruz.</p>
+        </div>
+        <div class="bento" id="bento">
+          <figure class="b b--1"><img loading="lazy" src="https://images.unsplash.com/photo-1590846406792-0adc7f938f1d?auto=format&fit=crop&w=1200&h=900&q=80" alt="Sıcak ışıklı iç salon" /><figcaption>İç salon</figcaption></figure>
+          <figure class="b b--2"><img loading="lazy" src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?auto=format&fit=crop&w=700&h=900&q=80" alt="Sokak terası" /><figcaption>Sokak terası</figcaption></figure>
+          <figure class="b b--3"><img loading="lazy" src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&h=600&q=80" alt="Bar bölümü" /><figcaption>Bar</figcaption></figure>
+          <figure class="b b--4"><img loading="lazy" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&h=600&q=80" alt="Latte art kahveler" /><figcaption>Kahve barı</figcaption></figure>
+          <figure class="b b--5"><img loading="lazy" src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=800&h=600&q=80" alt="Pencere kenarı masa" /><figcaption>Pencere kenarı</figcaption></figure>
+          <figure class="b b--6"><img loading="lazy" src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=800&h=600&q=80" alt="Paylaşım tabaklarıyla dolu masa" /><figcaption>Paylaşım masası</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- YORUMLAR -->
+    <section class="section reviews">
+      <div class="container">
+        <div class="rating reveal">
+          <b>4.8</b>
+          <div><div class="stars">★★★★★</div><span>Google'da 2.300+ yorum</span></div>
+        </div>
+        <div class="rev-grid">
+          <blockquote class="rev reveal"><p>“İzmir'deki en iyi serpme kahvaltı olabilir. Ekmekleri sıcacık, çay hiç bitmiyor.”</p><cite>Elif S.</cite></blockquote>
+          <blockquote class="rev reveal"><p>“Pizzası gerçekten Napoli'deki gibi. Bahçede akşam yemeği bambaşka bir keyif.”</p><cite>Kerem D.</cite></blockquote>
+          <blockquote class="rev reveal"><p>“Kordon'dan yürüyerek geldik, kolay bulduk. Kahveleri ve brownie'si efsane.”</p><cite>Aslı T.</cite></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONUM -->
+    <section class="section location" id="konum">
+      <div class="container loc-grid">
+        <div class="loc-card reveal">
+          <p class="eyebrow">Konum & Saatler</p>
+          <h2 class="h2">Bizi <em>bulun.</em></h2>
+          <address>
+            <svg viewBox="0 0 24 24"><use href="#i-pin"/></svg>
+            <span><b>Kıbrıs Şehitleri Cd. 1452 Sk. No: 8</b><br />Alsancak, Konak / İzmir</span>
+          </address>
+
+          <a class="btn btn--primary btn--xl btn--block js-dir" href="#"><svg class="ico" viewBox="0 0 24 24"><use href="#i-nav"/></svg> Yol Tarifi Al</a>
+          <div class="maps-alt">
+            <span>veya</span>
+            <a class="js-apple" href="#" target="_blank" rel="noopener">Apple Haritalar</a>
+            <a class="js-yandex" href="#" target="_blank" rel="noopener">Yandex Haritalar</a>
+          </div>
+
+          <ul class="howto">
+            <li><span>🚇</span><div><b>Metro / İZBAN</b>Alsancak durağına 5 dk yürüme</div></li>
+            <li><span>⛴️</span><div><b>Vapur</b>Alsancak iskelesine 8 dk yürüme</div></li>
+            <li><span>🅿️</span><div><b>Otopark</b>Sokak başında anlaşmalı otopark (2 saat ücretsiz)</div></li>
+          </ul>
+
+          <div class="loc-hours">
+            <div class="now" id="nowStatus"><i></i><span>—</span></div>
+            <table id="hoursTable">
+              <tr data-day="1"><td>Pazartesi – Perşembe</td><td>08:00 – 23:00</td></tr>
+              <tr data-day="5"><td>Cuma – Cumartesi</td><td>08:00 – 00:00</td></tr>
+              <tr data-day="0"><td>Pazar</td><td>09:00 – 23:00</td></tr>
+              <tr><td>Kahvaltı servisi</td><td>14:00'e kadar</td></tr>
+            </table>
+            <a class="loc-tel js-tel" href="tel:+902324440000">Rezervasyon: <b class="js-phone">0232 444 00 00</b></a>
+          </div>
+        </div>
+        <div class="map reveal">
+          <iframe title="Kekik konum haritası" src="https://maps.google.com/maps?q=K%C4%B1br%C4%B1s%20%C5%9Eehitleri%20Caddesi%20Alsancak%20%C4%B0zmir&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          <a class="map__btn js-dir" href="#"><svg viewBox="0 0 24 24"><use href="#i-nav"/></svg> Yol tarifini başlat</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="logo logo--light"><svg class="logo__leaf" viewBox="0 0 24 24"><use href="#i-leaf"/></svg><span>Kekik</span></a>
+      <nav><a href="#menu">Menü</a><a href="#mekan">Mekân</a><a href="#konum">Konum</a><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></nav>
+      <p>© <span id="year"></span> Kekik Mutfak & Kahve · Alsancak, İzmir</p>
+    </div>
+  </footer>
+
+  <!-- Mobil alt çubuk -->
+  <div class="dock">
+    <a class="dock__dir js-dir" href="#konum"><svg viewBox="0 0 24 24"><use href="#i-nav"/></svg> Yol Tarifi Al</a>
+    <a class="dock__tel js-tel" href="tel:+902324440000" aria-label="Ara"><svg viewBox="0 0 24 24"><use href="#i-phone"/></svg></a>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Görsel önizleme">
+    <button class="lightbox__close" aria-label="Kapat">×</button>
+    <img alt="" />
+  </div>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-leaf" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V9"/><path d="M12 13c-3 0-5-2-5-5 3 0 5 2 5 5ZM12 10c3 0 5-2 5-5-3 0-5 2-5 5ZM12 17c-3 0-5-2-5-5 3 0 5 2 5 5ZM12 14c3 0 5-2 5-5-3 0-5 2-5 5Z"/></g></symbol>
+      <symbol id="i-nav" viewBox="0 0 24 24"><path fill="currentColor" d="M21.7 2.3a1 1 0 0 0-1.05-.23l-18 7a1 1 0 0 0 .08 1.89l7.37 2.07 2.07 7.37a1 1 0 0 0 .93.73h.03a1 1 0 0 0 .93-.64l7-18a1 1 0 0 0-.36-1.19Z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z"/></symbol>
+    </defs>
+  </svg>
+
+  <script src="script.js"></script>
+</body>
+</html>
