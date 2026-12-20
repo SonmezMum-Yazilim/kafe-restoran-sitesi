@@ -1,8 +1,8 @@
 /* ==========================================================
-   Kekik — etkileşimler
+   Mimoza — etkileşimler
    Adres, koordinat ve telefonu buradan değiştirin.
    ========================================================== */
-const PLACE_NAME = "Kekik Mutfak & Kahve";
+const PLACE_NAME = "Mimoza Mutfak & Kahve";
 const ADDRESS = "Kıbrıs Şehitleri Caddesi, Alsancak, Konak, İzmir";
 const LAT = 38.4371, LNG = 27.1427;   // Haritada tam nokta (isteğe bağlı)
 const PHONE_DISPLAY = "0232 444 00 00";

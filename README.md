@@ -1,4 +1,4 @@
-# Kekik — Kafe & Restoran Sitesi
+# Mimoza — Kafe & Restoran Sitesi
 
 Kafe / restoran için tek sayfalık, mobil uyumlu tanıtım sitesi. Sıcak renkler, büyük yemek fotoğrafları.
 
